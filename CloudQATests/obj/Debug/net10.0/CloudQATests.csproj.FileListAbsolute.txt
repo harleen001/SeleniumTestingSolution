@@ -1,0 +1,5 @@
+D:\SeleniumTestingSolution\CloudQATests\obj\Debug\net10.0\CloudQATests.csproj.AssemblyReference.cache
+D:\SeleniumTestingSolution\CloudQATests\obj\Debug\net10.0\CloudQATests.GeneratedMSBuildEditorConfig.editorconfig
+D:\SeleniumTestingSolution\CloudQATests\obj\Debug\net10.0\CloudQATests.AssemblyInfoInputs.cache
+D:\SeleniumTestingSolution\CloudQATests\obj\Debug\net10.0\CloudQATests.AssemblyInfo.cs
+D:\SeleniumTestingSolution\CloudQATests\obj\Debug\net10.0\CloudQATests.csproj.CoreCompileInputs.cache
